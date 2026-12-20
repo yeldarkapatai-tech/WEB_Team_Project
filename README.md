@@ -4,7 +4,7 @@
 
 Проект выполнен в рамках финального задания **Fundamentals of Web Technologies (CSS 2001)** как развитие Midterm 1 (HTML + CSS) и Midterm 2 (JavaScript).
 
-- **GitHub:** https://github.com/yeldarkapatai-tech/AlmatyTravel
+- **GitHub:** https://github.com/yeldarkapatai-tech/WEB_Team_Project.git
 - **Презентация:** [docs/presentation.pdf](docs/presentation.pdf)
 
 ## 2. Команда
