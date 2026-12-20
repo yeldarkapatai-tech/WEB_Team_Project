@@ -10,7 +10,7 @@ Final project for Fundamentals of Web Technologies (CSS 2001), 2026–2027. Alma
 | Asylbek | Tours | `public/tours.html`, `public/css/tours.css`, `public/js/tours.js` (fetch, search, category filter and sorting) |
 | Yeldar | About | `public/about.html`, `public/css/about.css`, `public/js/about.js`, shared `public/js/navigation.js` (modal and burger menu) |
 | Alikhan | Contact | `public/contacts.html`, `public/css/contacts.css`, `public/js/contacts.js` (form validation, character counter and POST booking) |
-| Shared team work | Server, database and admin | `server.js`, `db.js`, `database/`, `public/admin.html`, `public/js/admin.js` |
+| Shared team work | Server, database and admin | `server.js`, `db.js`, `setup.js`, `database/`, `public/admin.html`, `public/js/admin.js` |
 
 Each student must commit their own work to the original Midterm 2 GitHub repository. Do not invent commit history.
 
@@ -40,6 +40,15 @@ The lecturer's individual Midterm feedback was not included with the project arc
 No React, Vue, Firebase, website builder or ready-made website template is used.
 
 ## How to run on a new computer
+
+### Option A — Windows, one click
+
+1. Install **Node.js LTS** and **PostgreSQL** (remember the `postgres` password).
+2. Download the project (`git clone https://github.com/yeldarkapatai-tech/AlmatyTravel.git` or the ZIP from GitHub and extract it completely).
+3. Double-click `START.bat`. On the first run it installs the packages, asks for the PostgreSQL password (typing is hidden), creates the `almaty_travel` database, the two tables and the 12 tours, writes `.env`, and starts the site at http://localhost:3000.
+4. `OPEN_ADMIN.bat` opens the admin page.
+
+### Option B — manual (any system)
 
 1. Install **Node.js 18+** and **PostgreSQL 13+**. Remember the password of the `postgres` user.
 2. Download the project:

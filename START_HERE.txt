@@ -1,0 +1,20 @@
+ALMATY TRAVEL — QUICK START
+
+1. Extract the ZIP completely. Do not run files from inside the archive.
+2. Close any old Almaty Travel server terminal window.
+3. Open the project folder and double-click START.bat.
+4. When the terminal asks for your PostgreSQL password, type it and press Enter. The characters are hidden while typing; this is normal.
+5. Wait for the message that the database is ready and the website is running. Keep the START.bat window open while using the site.
+
+Website: http://localhost:3000
+Admin page: http://localhost:3000/admin.html (or double-click OPEN_ADMIN.bat)
+
+The lecturer's final assessment says that an admin login is not required. For that reason this final version has no Sign in / Customer account system and uses exactly two database tables: tours and bookings.
+
+On the first run, START.bat installs npm packages if needed, asks for the PostgreSQL password, creates the almaty_travel database if it does not exist, creates the two required tables and adds 12 example tours if the tours table is empty. If you already have the previous Almaty Travel database, existing tours and bookings are kept; optional account data is removed because the final rubric requires two tables.
+
+Manual API checks:
+- http://localhost:3000/api/tours
+- http://localhost:3000/api/bookings
+
+Requirements: Node.js LTS and PostgreSQL installed; the PostgreSQL service must be running. Internet may be needed once to install npm packages.

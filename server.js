@@ -149,4 +149,8 @@ app.use((error, req, res, next) => {
 app.listen(port, "127.0.0.1", () => {
     console.log("Almaty Travel is running at http://localhost:" + port);
     console.log("Admin page: http://localhost:" + port + "/admin.html");
+    if (process.platform === "win32" && process.env.OPEN_BROWSER === "1") {
+        const { execFile } = require("child_process");
+        execFile("cmd.exe", ["/c", "start", "", "http://localhost:" + port]);
+    }
 });
