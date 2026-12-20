@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Almaty Travel tours: Thailand, Dubai, Miami, Turkey, Georgia and Samarkand. Prices and example travel dates.">
+    <title>Tours — Almaty Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tours.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/tours.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER общий для всей команды. Его стили — в style.css. -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Almaty Travel</a>
+            <button type="button" id="burger" class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+            <nav class="nav" id="menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="tours.html" class="nav-link active" aria-current="page">Tours</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contacts.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="theme-button" class="theme-button">Dark</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. КАТАЛОГ: карточки 3 в ряд на десктопе, 2 на планшете, 1 на телефоне -->
+        <section class="tours-catalog">
+            <div class="container">
+                <p class="tours-eyebrow">WHERE TO GO</p>
+                <h1 class="tours-title">Our <span>tours</span></h1>
+                <p class="tours-intro">
+                    Beaches, big cities and historic squares. Choose your destination and we will help plan the dates, hotel and flights.
+                </p>
+
+                <div class="tours-controls">
+                    <input type="search" id="tours-search" class="tours-search" placeholder="Search tours, e.g. Dubai" aria-label="Search tours">
+                    <select id="tours-sort" class="tours-sort-select" aria-label="Sort tours">
+                        <option value="default">Sort by: Default</option>
+                        <option value="price-asc">Price: Low to high</option>
+                        <option value="price-desc">Price: High to low</option>
+                        <option value="name-asc">Name: A–Z</option>
+                    </select>
+                    <div class="tours-filters">
+                        <button type="button" class="tours-filter active" data-category="all" aria-pressed="true">All</button>
+                        <button type="button" class="tours-filter" data-category="beach" aria-pressed="false">Beach</button>
+                        <button type="button" class="tours-filter" data-category="city" aria-pressed="false">Cities</button>
+                        <button type="button" class="tours-filter" data-category="nature" aria-pressed="false">Nature</button>
+                    </div>
+                </div>
+
+                <!-- Карточки загружаются из PostgreSQL через fetch. -->
+                <p class="data-status" id="tours-status" role="status">Loading tours…</p>
+                <div class="tours-list" id="tours-list"></div>
+                <p class="tours-empty" id="tours-empty">No tours found. Try a different search.</p>
+            </div>
+        </section>
+
+        <!-- 2. БЛИЖАЙШИЕ ДАТЫ: таблица, на телефоне прокручивается внутри обёртки -->
+        <section class="tours-dates">
+            <div class="container">
+                <p class="tours-eyebrow">SCHEDULE</p>
+                <h2 class="tours-subtitle">Example <span>schedule</span></h2>
+
+                <div class="tours-table-wrap">
+                    <table class="tours-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Tour</th>
+                                <th scope="col">Dates</th>
+                                <th scope="col">Duration</th>
+                                <th scope="col">Available seats</th>
+                                <th scope="col">Price</th>
+                                <th scope="col">Book</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Samarkand</td>
+                                <td>6–9 February 2027</td>
+                                <td>4 days</td>
+                                <td>9</td>
+                                <td>160 000 ₸</td>
+                                <td><a href="contacts.html" class="tours-link">Request</a></td>
+                            </tr>
+                            <tr>
+                                <td>Georgia</td>
+                                <td>14–19 February 2027</td>
+                                <td>5 days</td>
+                                <td>12</td>
+                                <td>195 000 ₸</td>
+                                <td><a href="contacts.html" class="tours-link">Request</a></td>
+                            </tr>
+                            <tr>
+                                <td>Turkey</td>
+                                <td>20–27 February 2027</td>
+                                <td>7 nights</td>
+                                <td>14</td>
+                                <td>310 000 ₸</td>
+                                <td><a href="contacts.html" class="tours-link">Request</a></td>
+                            </tr>
+                            <tr>
+                                <td>Dubai</td>
+                                <td>4–10 March 2027</td>
+                                <td>6 nights</td>
+                                <td>6</td>
+                                <td>380 000 ₸</td>
+                                <td><a href="contacts.html" class="tours-link">Request</a></td>
+                            </tr>
+                            <tr>
+                                <td>Thailand</td>
+                                <td>12–20 March 2027</td>
+                                <td>8 nights</td>
+                                <td>8</td>
+                                <td>420 000 ₸</td>
+                                <td><a href="contacts.html" class="tours-link">Request</a></td>
+                            </tr>
+                            <tr>
+                                <td>Miami</td>
+                                <td>27 March – 4 April 2027</td>
+                                <td>8 nights</td>
+                                <td>4</td>
+                                <td>850 000 ₸</td>
+                                <td><a href="contacts.html" class="tours-link">Request</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="tours-note">These dates, seats and prices are examples for the student project. Submit a request to ask about availability.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER общий для всей команды. Его стили — в style.css. -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <p class="logo">Almaty Travel</p>
+                <p>Travel agency in Almaty, Kazakhstan.</p>
+                <p>© 2026 Almaty Travel. All rights reserved.</p>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-title">Pages</h2>
+                <a href="index.html">Home</a>
+                <a href="tours.html">Tours</a>
+                <a href="about.html">About</a>
+                <a href="contacts.html">Contact</a>
+                <a href="photo-credits.html">Photo credits</a>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-title">Get in touch</h2>
+                <a href="tel:+77270000000">+7 727 000 00 00</a>
+                <a href="mailto:almatytravel@narxoz.kz">almatytravel@narxoz.kz</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.tiktok.com/">TikTok</a>
+            </div>
+        </div>
+    </footer>
+    <button type="button" id="top-button" class="top-button" aria-label="Back to top">↑</button>
+</body>
+</html>

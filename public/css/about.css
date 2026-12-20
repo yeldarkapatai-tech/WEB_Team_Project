@@ -1,0 +1,559 @@
+/* Стили страницы «О нас». Общие header и footer заданы в style.css. */
+
+/* Ритм секций и вступительный блок */
+.about-history,
+.about-process {
+    padding: 88px 0;
+}
+
+.about-history {
+    background: linear-gradient(120deg, #EDF8F9, #FFFAF2);
+}
+
+.about-process {
+    background: #F1F8F8;
+}
+
+.about-history > .container,
+.about-process > .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-eyebrow {
+    margin-bottom: 16px;
+    color: #0E5E6F;
+    font-family: "Manrope", Arial, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.about-title,
+.about-subtitle {
+    color: #163647;
+    font-family: "Unbounded", Arial, sans-serif;
+    text-align: center;
+}
+
+.about-title {
+    max-width: 860px;
+    margin-bottom: 20px;
+    font-size: 2.75rem;
+    line-height: 1.3;
+}
+
+.about-subtitle {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    line-height: 1.3;
+}
+
+.about-title span,
+.about-subtitle span {
+    color: #0E7A86;
+}
+
+.about-intro {
+    max-width: 700px;
+    margin-bottom: 56px;
+    color: #647782;
+    font-size: 1.125rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* История: две широкие карточки с чередованием сторон */
+.about-row {
+    display: flex;
+    align-items: stretch;
+    gap: 40px;
+    width: 100%;
+    margin-bottom: 24px;
+    padding: 22px;
+    border: 1px solid #D8E6E6;
+    border-radius: 26px;
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 26px rgba(24, 55, 70, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-row:last-child {
+    margin-bottom: 0;
+}
+
+.about-row:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(14, 94, 111, 0.16);
+}
+
+.about-row-reverse {
+    flex-direction: row-reverse;
+    border-color: transparent;
+    background: linear-gradient(135deg, #0E5E6F, #163647);
+}
+
+.about-photo,
+.about-text {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.about-photo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    overflow: hidden;
+    border: 1px solid rgba(14, 94, 111, 0.12);
+    border-radius: 20px;
+    background: linear-gradient(135deg, #D8E6E6, #0E7A86);
+}
+
+.about-row-reverse .about-photo {
+    border-color: rgba(255, 255, 255, 0.16);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 243, 215, 0.12));
+}
+
+.about-photo-emoji {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 112px;
+    height: 112px;
+    border: 1px solid rgba(255, 255, 255, 0.42);
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.22);
+    box-shadow: 0 12px 30px rgba(22, 54, 71, 0.14);
+    font-size: 4.5rem;
+    line-height: 1;
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 24px 20px 0;
+}
+
+.about-row-reverse .about-text {
+    padding: 20px 0 20px 24px;
+}
+
+.about-tag {
+    align-self: flex-start;
+    margin-bottom: 18px;
+    padding: 8px 14px;
+    border-radius: 30px;
+    background-color: #FFF3D7;
+    color: #163647;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.about-row-reverse .about-tag {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #FFF3D7;
+}
+
+.about-heading {
+    margin-bottom: 16px;
+    color: #163647;
+    font-family: "Unbounded", Arial, sans-serif;
+    font-size: 1.65rem;
+    line-height: 1.4;
+}
+
+.about-text p:not(.about-tag) {
+    margin-bottom: 14px;
+    color: #647782;
+    line-height: 1.8;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
+}
+
+.about-row-reverse .about-heading {
+    color: #FFFFFF;
+}
+
+.about-row-reverse .about-text p:not(.about-tag) {
+    color: #E5F3F3;
+}
+
+/* Список шагов: пять карточек одна под другой на всю ширину */
+.about-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.about-step {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    padding: 26px 30px;
+    border: 1px solid #D8E6E6;
+    border-radius: 24px;
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 26px rgba(24, 55, 70, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-step:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(14, 94, 111, 0.15);
+}
+
+.about-step-number {
+    display: flex;
+    flex: 0 0 52px;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #FFF3D7;
+    color: #163647;
+    font-family: "Manrope", Arial, sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.about-step-body {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 72ch;
+    margin-right: auto;
+}
+
+.about-step-body h3 {
+    margin-bottom: 9px;
+    color: #163647;
+    font-family: "Unbounded", Arial, sans-serif;
+    font-size: 1.08rem;
+    line-height: 1.45;
+}
+
+.about-step-body p {
+    color: #647782;
+    line-height: 1.75;
+}
+
+.about-step-button {
+    flex: 0 0 auto;
+    align-self: center;
+    padding: 11px 20px;
+    border: 0;
+    border-radius: 999px;
+    background-color: #FFF3D7;
+    color: #163647;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-step-button:hover {
+    transform: translateY(-2px);
+    background-color: #F2B33D;
+    box-shadow: 0 6px 16px rgba(22, 54, 71, 0.12);
+}
+
+.about-step-button:focus-visible,
+.about-modal-close:focus-visible {
+    outline: 3px solid #F2B33D;
+    outline-offset: 3px;
+}
+
+/* Модальное окно */
+.about-modal {
+    position: fixed;
+    z-index: 10;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background-color: rgba(22, 54, 71, 0.72);
+}
+
+.about-modal.open {
+    display: flex;
+}
+
+.about-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    padding: 40px;
+    border: 1px solid #D8E6E6;
+    border-radius: 24px;
+    background-color: #FFFFFF;
+    box-shadow: 0 16px 48px rgba(24, 55, 70, 0.2);
+}
+
+.about-modal-content h2 {
+    margin: 0 40px 16px 0;
+    color: #163647;
+    font-family: "Unbounded", Arial, sans-serif;
+    font-size: 1.4rem;
+    line-height: 1.4;
+}
+
+.about-modal-content p {
+    color: #647782;
+    line-height: 1.8;
+}
+
+.about-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background-color: #FFF3D7;
+    color: #163647;
+    font: 700 1.5rem/1 "Manrope", Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.about-modal-close:hover {
+    background-color: #F2B33D;
+}
+
+.about-modal-open {
+    overflow: hidden;
+}
+
+.about-step-last {
+    border-color: transparent;
+    background: linear-gradient(135deg, #0E5E6F, #163647);
+}
+
+.about-step-last .about-step-number {
+    background-color: #FFFFFF;
+}
+
+.about-step-last h3 {
+    color: #FFFFFF;
+}
+
+.about-step-last p {
+    color: #E5F3F3;
+}
+
+/* Планшет */
+@media (max-width: 1023px) {
+    .about-history,
+    .about-process {
+        padding: 72px 0;
+    }
+
+    .about-title {
+        max-width: 760px;
+        font-size: 2.25rem;
+    }
+
+    .about-subtitle {
+        font-size: 2rem;
+    }
+
+    .about-intro {
+        max-width: 660px;
+        margin-bottom: 44px;
+    }
+
+    .about-row {
+        gap: 26px;
+        padding: 18px;
+    }
+
+    .about-photo {
+        min-height: 250px;
+    }
+
+    .about-photo-emoji {
+        width: 96px;
+        height: 96px;
+        font-size: 3.8rem;
+    }
+
+    .about-text {
+        padding-right: 10px;
+    }
+
+    .about-row-reverse .about-text {
+        padding-left: 10px;
+    }
+
+    .about-heading {
+        font-size: 1.4rem;
+    }
+
+    .about-step {
+        gap: 18px;
+        padding: 22px;
+    }
+
+    .about-step-number {
+        flex-basis: 48px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .about-step-body h3 {
+        font-size: 1rem;
+    }
+
+    .about-step-button {
+        padding: 10px 16px;
+    }
+}
+
+/* Телефон */
+@media (max-width: 767px) {
+    .about-history,
+    .about-process {
+        padding: 52px 0;
+    }
+
+    .about-eyebrow {
+        margin-bottom: 12px;
+        font-size: 0.65rem;
+        letter-spacing: 1.5px;
+    }
+
+    .about-title {
+        margin-bottom: 16px;
+        font-size: 1.7rem;
+    }
+
+    .about-subtitle {
+        margin-bottom: 28px;
+        font-size: 1.55rem;
+    }
+
+    .about-intro {
+        margin-bottom: 32px;
+        font-size: 1rem;
+        line-height: 1.75;
+    }
+
+    .about-row,
+    .about-row-reverse {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        padding: 12px;
+        border-radius: 22px;
+    }
+
+    .about-photo {
+        flex: 0 0 auto;
+        min-height: 210px;
+        border-radius: 16px;
+    }
+
+    .about-photo-emoji {
+        width: 84px;
+        height: 84px;
+        font-size: 3.3rem;
+    }
+
+    .about-text,
+    .about-row-reverse .about-text {
+        flex: 0 0 auto;
+        padding: 4px 8px 10px;
+    }
+
+    .about-heading {
+        margin-bottom: 12px;
+        font-size: 1.25rem;
+    }
+
+    .about-steps {
+        gap: 14px;
+    }
+
+    .about-step {
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 18px;
+        border-radius: 20px;
+    }
+
+    .about-step:hover {
+        transform: none;
+    }
+
+    .about-step-number {
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        font-size: 0.95rem;
+    }
+
+    .about-step-body {
+        flex: 1 1 0;
+        max-width: none;
+        margin-right: 0;
+    }
+
+    .about-step-body h3 {
+        margin: 2px 0 8px;
+        font-size: 0.95rem;
+    }
+
+    .about-step-body p {
+        font-size: 0.92rem;
+        line-height: 1.65;
+    }
+
+    .about-step-button {
+        margin-left: 56px;
+        padding: 10px 16px;
+    }
+
+    .about-modal {
+        padding: 16px;
+    }
+
+    .about-modal-content {
+        padding: 32px 24px;
+    }
+
+    .about-modal-content h2 {
+        font-size: 1.15rem;
+    }
+}
+
+.about-photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }

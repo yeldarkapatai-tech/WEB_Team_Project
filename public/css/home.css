@@ -1,0 +1,492 @@
+/* Только главная страница. Все классы начинаются с home-. */
+/* Общие шапка, подвал, шрифты и кнопка остаются в style.css. */
+
+/* Маленькая надпись над заголовками */
+.home-eyebrow {
+    color: #0E5E6F;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.home-section-title {
+    font-size: 2.5rem;
+    color: #163647;
+    margin-bottom: 40px;
+}
+
+.home-section-title span {
+    color: #0E7A86;
+}
+
+/* 1. HERO: текст слева, фотография справа */
+.home-hero {
+    padding: 72px 0 88px;
+    background: linear-gradient(120deg, #EDF8F9, #FFFAF2);
+}
+
+.home-hero-inner {
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+
+.home-hero-text,
+.home-hero-photo {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-hero-title {
+    font-size: 3.65rem;
+    color: #163647;
+    margin-bottom: 24px;
+}
+
+.home-hero-title span {
+    color: #0E7A86;
+}
+
+.home-hero-description {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: #536B78;
+    max-width: 490px;
+    margin-bottom: 32px;
+}
+
+.home-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.home-main-button {
+    padding: 18px 28px;
+    box-shadow: 0 12px 24px #F2B33D55;
+}
+
+.home-second-button {
+    display: inline-block;
+    font-size: 0.875rem;
+    font-weight: 800;
+    color: #0E5E6F;
+    padding: 12px 0;
+    border-bottom: 1px solid #0E5E6F;
+}
+
+.home-second-button:hover {
+    color: #1D2B3A;
+}
+
+.home-hero-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 46px;
+    font-size: 0.8rem;
+    color: #506B75;
+    font-weight: 700;
+}
+
+.home-hero-details span {
+    border-left: 3px solid #F2B33D;
+    padding-left: 10px;
+}
+
+.home-hero-photo {
+    position: relative;
+    height: 550px;
+    border-radius: 32px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px #0E5E6F33;
+}
+
+.home-hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-hero-photo-top {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    background: #FFFFFF;
+    border-radius: 30px;
+    padding: 9px 16px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #163647;
+    letter-spacing: 1px;
+}
+
+.home-hero-photo-bottom {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 16px 23px;
+    box-shadow: 0 6px 20px #00000018;
+}
+
+.home-hero-photo-bottom span {
+    display: block;
+    color: #72818A;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.home-hero-photo-bottom strong {
+    display: block;
+    font-family: "Unbounded", Arial, sans-serif;
+    font-size: 1.25rem;
+    color: #0E5E6F;
+}
+
+/* 2. НАПРАВЛЕНИЯ: три карточки в ряд */
+.home-destinations {
+    padding: 96px 0;
+    background: #FFFFFF;
+}
+
+.home-destinations-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 12px;
+}
+
+.home-destinations-top .home-section-title {
+    margin-bottom: 26px;
+}
+
+.home-destinations-intro {
+    max-width: 350px;
+    margin-bottom: 30px;
+    color: #647782;
+    line-height: 1.7;
+}
+
+.home-destinations-list {
+    display: flex;
+    gap: 22px;
+}
+
+.home-destination-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-destination-link {
+    position: relative;
+    display: block;
+    height: 420px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px #102F3A25;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Локальные изображения: карточки доступны даже без интернета. */
+.home-thailand .home-destination-link {
+    background-image: linear-gradient(to top, #071C29CC, #071C2900 66%), url("../img/hero-thailand.jpg");
+}
+
+.home-dubai .home-destination-link {
+    background-image: linear-gradient(to top, #071C29DD, #071C2900 66%), url("../img/dubai-backup.png");
+}
+
+.home-miami .home-destination-link {
+    background-image: linear-gradient(to top, #071C29DD, #071C2900 66%), url("../img/miami-backup.png");
+}
+
+.home-destination-number {
+    position: absolute;
+    left: 22px;
+    top: 22px;
+    padding: 8px 12px;
+    background: #FFFFFF;
+    color: #0E5E6F;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 30px;
+}
+
+.home-destination-text {
+    position: absolute;
+    bottom: 24px;
+    left: 25px;
+    right: 20px;
+    color: #FFFFFF;
+}
+
+.home-destination-text p {
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.home-destination-text h3 {
+    font-size: 2rem;
+    margin-bottom: 17px;
+}
+
+.home-destination-text span {
+    display: inline-block;
+    padding-bottom: 5px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    border-bottom: 2px solid #F2B33D;
+}
+
+/* 3. ПОЧЕМУ МЫ: слева большой блок, справа два маленьких */
+.home-why {
+    padding: 96px 0;
+    background: #F1F8F8;
+}
+
+.home-why-layout {
+    display: flex;
+    gap: 22px;
+    align-items: stretch;
+}
+
+.home-why-main {
+    flex: 1.35;
+    min-width: 0;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 42px;
+    color: #FFFFFF;
+    border-radius: 26px;
+    background: linear-gradient(135deg, #0C5D6C, #103343);
+}
+
+.home-why-topline {
+    color: #BFE3E0;
+    font-weight: 800;
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+.home-why-main h3 {
+    font-size: 1.75rem;
+    line-height: 1.35;
+    max-width: 510px;
+    margin-bottom: 22px;
+}
+
+.home-why-main p {
+    line-height: 1.8;
+    color: #E5F3F3;
+}
+
+.home-why-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #5C8990;
+    padding-top: 22px;
+    margin-top: 36px;
+    font-size: 0.875rem;
+    font-weight: 800;
+}
+
+.home-why-bottom span {
+    color: #F2B33D;
+    font-size: 2rem;
+}
+
+.home-why-side {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.home-why-card {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 34px;
+    border-radius: 26px;
+    border: 1px solid #D8E6E6;
+    background: #FFFFFF;
+    box-shadow: 0 6px 22px #1837460B;
+}
+
+.home-why-card-number {
+    background: #FFF3D7;
+    color: #A87000;
+    padding: 12px;
+    border-radius: 16px;
+    font-size: 0.875rem;
+    font-weight: 800;
+}
+
+.home-why-card h3 {
+    color: #173749;
+    font-size: 1.125rem;
+    margin-bottom: 12px;
+}
+
+.home-why-card p {
+    color: #647782;
+    line-height: 1.7;
+}
+
+/* 4. ОТЗЫВ: только одна колонка по центру */
+.home-review {
+    padding: 104px 0 112px;
+    background: #FFF8EE;
+}
+
+.home-review-inner {
+    max-width: 790px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.home-review .home-section-title {
+    margin-bottom: 12px;
+}
+
+.home-quote-sign {
+    color: #E6B453;
+    font-family: Georgia, serif;
+    font-size: 6rem;
+    height: 88px;
+    line-height: 1;
+}
+
+.home-review-quote {
+    font-size: 1.5rem;
+    line-height: 1.9;
+    color: #2C4654;
+    margin: 4px 0 26px;
+}
+
+.home-review-author {
+    font-size: 0.8rem;
+    color: #6B7C84;
+    font-weight: 700;
+}
+
+/* ПЛАНШЕТ: до 1024px */
+@media (max-width: 1024px) {
+    .home-hero,
+    .home-destinations,
+    .home-why,
+    .home-review {
+        padding: 70px 0;
+    }
+
+    .home-hero-inner { gap: 4%; }
+    .home-hero-title { font-size: 2.55rem; }
+    .home-hero-description { font-size: 1rem; }
+    .home-hero-photo { height: 440px; }
+    .home-hero-details { gap: 12px; margin-top: 28px; }
+
+    .home-section-title { font-size: 2rem; }
+    .home-destination-link { height: 340px; }
+    .home-destination-text h3 { font-size: 1.5rem; }
+
+    .home-why-main { padding: 30px; min-height: 370px; }
+    .home-why-main h3 { font-size: 1.45rem; }
+    .home-why-card { padding: 24px; gap: 14px; }
+    .home-why-card h3 { font-size: 1rem; }
+    .home-review-quote { font-size: 1.35rem; }
+}
+
+/* ТЕЛЕФОН: до 767px */
+@media (max-width: 767px) {
+    .home-hero,
+    .home-destinations,
+    .home-why,
+    .home-review {
+        padding: 48px 0;
+    }
+
+    .home-eyebrow { font-size: 0.65rem; letter-spacing: 1px; }
+    .home-section-title { font-size: 1.6rem; margin-bottom: 28px; }
+
+    .home-hero-inner { flex-direction: column; align-items: stretch; gap: 32px; }
+    .home-hero-title { font-size: 2.05rem; margin-bottom: 18px; }
+    .home-hero-description { font-size: 1rem; margin-bottom: 24px; }
+    .home-hero-actions { gap: 12px; }
+    .home-main-button { width: 100%; }
+    .home-second-button { margin: 0 auto; }
+    .home-hero-details { margin-top: 26px; gap: 10px; }
+    .home-hero-details span { font-size: 0.73rem; }
+    .home-hero-photo { flex: auto; height: 355px; border-radius: 24px; }
+    .home-hero-photo-top { top: 16px; right: 14px; }
+    .home-hero-photo-bottom { left: 16px; bottom: 16px; padding: 12px 17px; }
+
+    .home-destinations-top { flex-direction: column; align-items: flex-start; gap: 0; }
+    .home-destinations-top .home-section-title { margin-bottom: 18px; }
+    .home-destinations-intro { margin-bottom: 25px; }
+    .home-destinations-list { flex-direction: column; gap: 18px; }
+    .home-destination-card { flex: auto; }
+    .home-destination-link { height: 350px; }
+    .home-destination-text h3 { font-size: 1.8rem; }
+
+    .home-why-layout { flex-direction: column; gap: 16px; }
+    .home-why-main { flex: auto; min-height: 0; padding: 26px; }
+    .home-why-main h3 { font-size: 1.4rem; }
+    .home-why-bottom { margin-top: 26px; }
+    .home-why-side { flex: auto; gap: 16px; }
+    .home-why-card { padding: 25px; }
+
+    .home-review .home-section-title { font-size: 1.45rem; }
+    .home-quote-sign { font-size: 4rem; height: 65px; }
+    .home-review-quote { font-size: 1.1rem; line-height: 1.8; }
+}
+
+
+/* При переходе по ссылке sticky header не перекрывает заголовок. */
+#home-destinations { scroll-margin-top: 88px; }
+.home-destination-link:hover .home-destination-text span {
+    color: #F2B33D;
+}
+.home-destination-link:focus-visible {
+    outline: 3px solid #F2B33D;
+    outline-offset: 4px;
+}
+@media (max-width: 400px) {
+    .home-hero-title { font-size: 1.8rem; }
+    .home-why-card { padding: 20px; gap: 12px; }
+    .home-why-card > div { min-width: 0; }
+}
+
+.home-cta { margin-top: 28px; }
+
+/* The first three tours from the database use the original card design. */
+.home-destination-link { background: linear-gradient(140deg, #0E7A86, #163647); }
+.home-destination-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.home-destination-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, #071C29EE, #071C2900 70%);
+}
+.home-destination-number, .home-destination-text { z-index: 1; }
+.home-destination-text h3 { overflow-wrap: anywhere; }

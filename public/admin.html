@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Almaty Travel administration page for bookings and tours.">
+    <title>Admin — Almaty Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+<body class="admin-dashboard">
+    <aside class="admin-sidebar">
+        <a class="dashboard-brand" href="admin.html"><span class="brand-monogram">AT</span><span>Almaty Travel<small>Management</small></span></a>
+        <p class="sidebar-caption">ADMIN MENU</p>
+        <nav aria-label="Admin sections">
+            <a href="#submissions">Visitor submissions</a>
+            <a href="#add-tour">Add a tour</a>
+            <a href="#manage-tours">Manage tours</a>
+        </nav>
+        <div class="sidebar-bottom"><a href="index.html">← Back to website</a></div>
+    </aside>
+
+    <main class="admin-content" id="admin-page">
+        <header class="admin-header">
+            <div>
+                <p class="admin-eyebrow">ALMATY TRAVEL · MANAGEMENT</p>
+                <h1>Admin panel</h1>
+                <p>Manage visitor requests and tour offers.</p>
+            </div>
+            <button type="button" id="theme-button" class="theme-button">Dark</button>
+        </header>
+
+        <section class="admin-card" id="submissions">
+            <div class="admin-card-heading">
+                <div><p class="admin-eyebrow">01 · BOOKINGS</p><h2>Visitor submissions</h2></div>
+                <span class="admin-count" id="bookings-count">—</span>
+            </div>
+            <p class="data-status" id="bookings-status" role="status">Loading submissions…</p>
+            <div class="admin-table-wrap">
+                <table class="admin-table">
+                    <thead><tr>
+                        <th scope="col">ID</th><th scope="col">Name</th><th scope="col">Phone</th>
+                        <th scope="col">Email</th><th scope="col">Travel date</th>
+                        <th scope="col">Travellers</th><th scope="col">Preferences</th>
+                    </tr></thead>
+                    <tbody id="bookings-list"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="admin-card" id="add-tour">
+            <div class="admin-card-heading"><div><p class="admin-eyebrow">02 · NEW OFFER</p><h2>Add a tour</h2></div></div>
+            <p class="admin-help">New tours are saved in PostgreSQL and appear on the Tours page.</p>
+            <p class="data-status" id="admin-form-status" role="status" hidden></p>
+            <form id="admin-tour-form" class="admin-form">
+                <div class="admin-field"><label for="tour-name">Tour name</label><input id="tour-name" name="name" required minlength="2" maxlength="100"></div>
+                <div class="admin-field"><label for="tour-category">Category</label><select id="tour-category" name="category" required><option value="beach">Beach</option><option value="city">Cities</option><option value="nature">Nature</option></select></div>
+                <div class="admin-field"><label for="tour-region">Region</label><input id="tour-region" name="region" required minlength="2" maxlength="60"></div>
+                <div class="admin-field"><label for="tour-meta">Tour details</label><input id="tour-meta" name="meta" required minlength="2" maxlength="120" placeholder="5 days · hotel included"></div>
+                <div class="admin-field"><label for="tour-price">Price (KZT)</label><input id="tour-price" name="price" type="number" min="1" max="100000000" step="1" required></div>
+                <div class="admin-field"><label for="tour-image">Photo</label><select id="tour-image" name="image">
+                    <option value="">No photo</option><option value="img/hero-thailand.jpg">Thailand</option>
+                    <option value="img/dubai.jpg">Dubai</option><option value="img/miami.jpg">Miami</option>
+                    <option value="img/turkey.jpg">Turkey</option><option value="img/georgia.jpg">Georgia</option>
+                    <option value="img/samarkand.jpg">Samarkand</option><option value="img/kolsai.jpg">Kolsai Lakes</option>
+                    <option value="img/charyn.jpg">Charyn Canyon</option><option value="img/astana.jpg">Astana</option>
+                    <option value="img/altyn-emel.jpg">Altyn-Emel</option><option value="img/burabay.jpg">Burabay</option>
+                    <option value="img/aktau.jpg">Aktau</option>
+                </select></div>
+                <div class="admin-field admin-full"><label for="tour-description">Description</label><textarea id="tour-description" name="description" rows="3" required minlength="2" maxlength="500"></textarea></div>
+                <div class="admin-form-actions"><button class="button" type="submit">Save tour</button></div>
+            </form>
+        </section>
+
+        <section class="admin-card" id="manage-tours">
+            <div class="admin-card-heading"><div><p class="admin-eyebrow">03 · CATALOGUE</p><h2>Manage tours</h2></div><span class="admin-count" id="tours-count">—</span></div>
+            <p class="data-status" id="admin-tours-status" role="status">Loading tours…</p>
+            <div class="admin-table-wrap">
+                <table class="admin-table">
+                    <thead><tr><th scope="col">ID</th><th scope="col">Tour</th><th scope="col">Photo</th><th scope="col">Category</th><th scope="col">Price</th><th scope="col">Action</th></tr></thead>
+                    <tbody id="admin-tours-list"></tbody>
+                </table>
+            </div>
+        </section>
+        <footer class="admin-footer">Almaty Travel · Local project management</footer>
+    </main>
+    <button type="button" id="top-button" class="top-button" aria-label="Back to top">↑</button>
+</body>
+</html>

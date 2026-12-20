@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<!-- ОРТАҚ ЖОБА: 1-Адам — Главная; 2-Адам — Туры; 3-Адам — О нас; 4-Адам — временные Контакты. -->
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Almaty Travel — tours to Thailand, Dubai, Miami and other countries." name="description"/>
+  <title>
+   About us — Almaty Travel
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/about.css" rel="stylesheet"/>
+  <!-- 3-Адам: стили для этой страницы — css/about.css -->
+     <script src="js/common.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/about.js" defer></script>
+</head>
+ <body>
+  <!-- РАЗДЕЛЕНИЕ РАБОТЫ ПО УЧАСТНИКАМ: комментарии видны только в коде, не на сайте. -->
+  <!-- ОБЩИЙ HEADER: 1-Адам. Одинаковый на всех страницах. -->
+  <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Almaty Travel</a>
+            <button type="button" id="burger" class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+            <nav class="nav" id="menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="tours.html" class="nav-link">Tours</a></li>
+                    <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+                    <li><a href="contacts.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="theme-button" class="theme-button">Dark</button>
+            </div>
+        </div>
+    </header>
+  <main>
+   <!-- 3-Адам: О нас — Almaty Travel — начало основной части страницы. -->
+   <section class="section about-history">
+    <div class="container">
+     <p class="about-eyebrow">
+      ABOUT US
+     </p>
+     <h1 class="about-title">
+      We love travel
+      <span>
+       and helping others explore
+      </span>
+     </h1>
+     <p class="about-intro">
+      Almaty Travel is a small travel agency based in Almaty. We carefully select trips as we would for ourselves and our families.
+     </p>
+     <article class="about-row">
+      <div class="about-photo">
+       <img src="img/kolsai.jpg" alt="Kolsai Lakes in Kazakhstan" loading="lazy">
+      </div>
+      <div class="about-text">
+       <h2 class="about-heading">
+        How it started
+       </h2>
+       <p>
+        It began with a simple idea: travel should be exciting, clear and convenient. We wanted to help people find trips that suit their needs.
+       </p>
+       <p>
+        We believe a great trip leaves you asking, “Where should we go next?”
+       </p>
+      </div>
+     </article>
+     <article class="about-row about-row-reverse">
+      <div class="about-photo">
+       <img src="img/dubai.jpg" alt="Dubai Marina skyline" loading="lazy">
+      </div>
+      <div class="about-text">
+       <h2 class="about-heading">
+        A team that loves to travel
+       </h2>
+       <p>
+        We research our destinations to help you choose hotels, excursions and experiences.
+       </p>
+       <p>
+        We stay in touch before and during your trip, so there is always someone ready to help.
+       </p>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section class="section section-alt about-process">
+    <div class="container">
+     <p class="about-eyebrow">
+      OUR APPROACH
+     </p>
+     <h2 class="about-subtitle">
+      How we
+      <span>
+       work
+      </span>
+     </h2>
+     <ol class="about-steps">
+      <li class="about-step">
+       <span class="about-step-number">
+        1
+       </span>
+       <div class="about-step-body">
+        <h3>
+         We listen first
+        </h3>
+        <p>
+          First, we learn where you want to go, who is travelling and what your ideal holiday looks like.
+        </p>
+       </div>
+       <button class="btn about-step-button" data-title="We listen first" data-text="We learn about your travel preferences, group size, budget and expectations, then suggest a trip that meets your needs." type="button">
+        Learn more
+       </button>
+      </li>
+      <li class="about-step">
+       <span class="about-step-number">
+        2
+       </span>
+       <div class="about-step-body">
+        <h3>
+         Compare options
+        </h3>
+        <p>
+          We show suitable itineraries and explain the differences in price, terms and experiences.
+        </p>
+       </div>
+       <button class="btn about-step-button" data-title="Compare options" data-text="We compare suitable routes, prices and experiences so you can make an informed choice." type="button">
+        Learn more
+       </button>
+      </li>
+      <li class="about-step">
+       <span class="about-step-number">
+        3
+       </span>
+       <div class="about-step-body">
+        <h3>
+         Transparent pricing
+        </h3>
+        <p>
+          We explain the full cost, including flights, hotel, transfers and insurance, and record the terms in the agreement.
+        </p>
+       </div>
+       <button class="btn about-step-button" data-title="Transparent pricing" data-text="Before booking, we explain everything included in the trip and its total cost, including flights, accommodation, transfers and insurance." type="button">
+        Learn more
+       </button>
+      </li>
+      <li class="about-step">
+       <span class="about-step-number">
+        4
+       </span>
+       <div class="about-step-body">
+        <h3>
+         Prepare for your trip
+        </h3>
+        <p>
+          We explain which documents to prepare and share tips on the weather, clothing and local rules.
+        </p>
+       </div>
+       <button class="btn about-step-button" data-title="Prepare for your trip" data-text="Before departure, we remind you about travel documents and important dates and share useful local advice." type="button">
+        Learn more
+       </button>
+      </li>
+      <li class="about-step">
+       <span class="about-step-number">
+        5
+       </span>
+       <div class="about-step-body">
+        <h3>
+         Stay in touch
+        </h3>
+        <p>
+          If you have a question while travelling, contact your manager. We will help you find a solution and contact local partners if needed.
+        </p>
+       </div>
+       <button class="btn about-step-button" data-title="Stay in touch" data-text="During your trip, you can contact your travel manager for help. We will work with our local partners when needed." type="button">
+        Learn more
+       </button>
+      </li>
+     </ol>
+    </div>
+   </section>
+   <div aria-hidden="true" aria-labelledby="about-modal-title" aria-modal="true" class="about-modal" id="about-modal" role="dialog">
+    <div class="about-modal-content">
+     <button aria-label="Close dialog" class="btn about-modal-close" id="about-modal-close" type="button">
+      ×
+     </button>
+     <h2 id="about-modal-title"></h2>
+     <p id="about-modal-text"></p>
+    </div>
+   </div>
+   <!-- 3-Адам: конец основной части страницы. -->
+  </main>
+  <!-- ОБЩИЙ FOOTER: 1-Адам. Одинаковый на всех страницах. -->
+  <footer class="footer">
+   <div class="container footer-inner">
+    <div class="footer-col">
+     <p class="logo">
+      Almaty Travel
+     </p>
+     <p>
+      Travel agency in Almaty, Kazakhstan.
+     </p>
+     <p>
+      © 2026 Almaty Travel
+     </p>
+    </div>
+    <div class="footer-col">
+     <h2 class="footer-title">
+      Pages
+     </h2>
+     <a href="index.html">
+      Home
+     </a>
+     <a href="tours.html">
+      Tours
+     </a>
+     <a href="about.html">
+      About
+     </a>
+     <a href="contacts.html">
+      Contact
+     </a>
+    </div>
+    <div class="footer-col">
+     <h2 class="footer-title">
+      Get in touch
+     </h2>
+     <a href="tel:+77270000000">
+      +7 727 000 00 00
+     </a>
+     <a href="mailto:almatytravel@narxoz.kz">
+      almatytravel@narxoz.kz
+     </a>
+     <a href="https://www.instagram.com/">
+      Instagram
+     </a>
+     <a href="https://www.tiktok.com/">
+      TikTok
+     </a>
+    </div>
+   </div>
+  </footer>
+     <button type="button" id="top-button" class="top-button" aria-label="Back to top">↑</button>
+</body>
+</html>
+

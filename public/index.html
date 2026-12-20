@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Almaty Travel — trips to Thailand, Dubai, Miami and other destinations.">
+    <title>Almaty Travel — Your next adventure</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/home.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER общий для всей команды. Его стили — в style.css. -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Almaty Travel</a>
+            <button type="button" id="burger" class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+            <nav class="nav" id="menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                    <li><a href="tours.html" class="nav-link">Tours</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contacts.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="theme-button" class="theme-button">Dark</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO: текст + фото в 2 колонки -->
+        <section class="home-hero">
+            <div class="container home-hero-inner">
+                <div class="home-hero-text">
+                    <p class="home-eyebrow">EXPLORE THE WORLD</p>
+                    <h1 class="home-hero-title">Discover your <span>next adventure.</span></h1>
+                    <p class="home-hero-description">
+                        Discover the blue waters of Thailand, the skyline of Dubai and sunny Miami. Choose your destination and let us help you plan your trip.
+                    </p>
+                    <div class="home-hero-actions">
+                        <a href="tours.html" class="button home-main-button">Find a tour →</a>
+                        <a href="#home-destinations" class="home-second-button">Explore destinations ↓</a>
+                    </div>
+                    <div class="home-hero-details">
+                        <span>Beach</span>
+                        <span>City breaks</span>
+                        <span>New experiences</span>
+                    </div>
+                </div>
+
+                <div class="home-hero-photo">
+                    <img src="img/hero-thailand.jpg" alt="Turquoise sea, beach and cliffs in Thailand">
+                    
+                    <div class="home-hero-photo-bottom">
+                        <span>DESTINATION</span>
+                        <strong>Thailand</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. НАПРАВЛЕНИЯ: три одинаковые вертикальные карточки -->
+        <section class="home-destinations" id="home-destinations">
+            <div class="container">
+                <div class="home-destinations-top">
+                    <div>
+                        <p class="home-eyebrow">POPULAR DESTINATIONS</p>
+                        <h2 class="home-section-title">The world is waiting <span>for you</span></h2>
+                    </div>
+                    <p class="home-destinations-intro">
+                        From ocean beaches to city skylines and tropical islands, find the right trip for you.
+                    </p>
+                </div>
+
+                <p class="data-status" id="home-status" role="status">Loading tours…</p>
+                <div class="home-destinations-list" id="home-tours"></div>
+            </div>
+        </section>
+
+        <!-- 3. ПОЧЕМУ МЫ: большой блок слева + 2 малых справа -->
+        <section class="home-why">
+            <div class="container">
+                <p class="home-eyebrow">WHY TRAVEL WITH US</p>
+                <h2 class="home-section-title">More experiences. <span>Less worry.</span></h2>
+
+                <div class="home-why-layout">
+                    <article class="home-why-main">
+                        <div>
+                            <p class="home-why-topline">ALMATY TRAVEL / YOUR JOURNEY</p>
+                            <h3>From your first idea to the departure gate.</h3>
+                            <p>
+                                Tell us what you enjoy, whether it is the sea, exploring cities or outdoor adventures. We help you choose a destination and plan your journey.
+                            </p>
+                        </div>
+                        <div class="home-why-bottom">Your holiday, your story. <span>↗</span></div>
+                    </article>
+
+                    <div class="home-why-side">
+                        <article class="home-why-card">
+                            
+                            <div>
+                                <h3>A trip that suits you</h3>
+                                <p>Choose a relaxing beach holiday or an active adventure.</p>
+                            </div>
+                        </article>
+                        <article class="home-why-card">
+                            
+                            <div>
+                                <h3>Help with the details</h3>
+                                <p>We help you decide what to see and what to prepare before travelling.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ОТЗЫВ: одна колонка по центру. Текст пока пример. -->
+        <section class="home-review">
+            <div class="container">
+                <div class="home-review-inner">
+                    <p class="home-eyebrow">TRAVEL STORIES</p>
+                    <h2 class="home-section-title">Moments that <span>stay with us</span></h2>
+                    <p class="home-quote-sign">“</p>
+                    <blockquote class="home-review-quote">
+                        “We had always wanted to see the sea and finally took the trip. The best part was realising how many wonderful memories we could bring home.”
+                    </blockquote>
+                    <p class="home-review-author">Sample review for this student project</p>
+                    <a class="button home-cta" href="contacts.html#request-form">Request a tour</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER общий для всей команды. Его стили — в style.css. -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <p class="logo">Almaty Travel</p>
+                <p>Travel agency in Almaty, Kazakhstan.</p>
+                <p>© 2026 Almaty Travel. All rights reserved.</p>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-title">Pages</h2>
+                <a href="index.html">Home</a>
+                <a href="tours.html">Tours</a>
+                <a href="contacts.html">Contact</a>
+                <a href="about.html">About</a>
+                <a href="photo-credits.html">Photo credits</a>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-title">Get in touch</h2>
+                <a href="tel:+77270000000">+7 727 000 00 00</a>
+                <a href="mailto:almatytravel@narxoz.kz">almatytravel@narxoz.kz</a>
+                <a href="https://www.instagram.com/">Instagram: @almatytravel</a>
+                <a href="https://www.tiktok.com/">TikTok: @almatytravel</a>
+            </div>
+        </div>
+    </footer>
+    <button type="button" id="top-button" class="top-button" aria-label="Back to top">↑</button>
+</body>
+</html>

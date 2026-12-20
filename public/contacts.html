@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Almaty Travel or request a customised tour.">
+    <title>Contact — Almaty Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contacts.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/contacts.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Almaty Travel</a>
+            <button type="button" id="burger" class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+            <nav class="nav" id="menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="tours.html" class="nav-link">Tours</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contacts.html" class="nav-link active" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" id="theme-button" class="theme-button">Dark</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacts-hero">
+            <div class="container contacts-hero-inner">
+                <h1 class="contacts-hero-title">Contact</h1>
+                <p class="contacts-hero-text">
+                    Get in touch in the way that suits you best. We are here to help you organise your next trip.
+                </p>
+            </div>
+        </section>
+
+        <section class="contacts-main">
+            <div class="container">
+                <div class="contacts-card">
+                    <h2 class="contacts-card-title">Contact information</h2>
+
+                    <div class="contacts-list">
+                        <article class="contacts-item">
+                            <div class="contacts-icon">
+                                <img src="img/phone.png" alt="" width="28" height="28">
+                            </div>
+                            <div class="contacts-info">
+                                <h3>Phone</h3>
+                                <p>Call us for advice</p>
+                            </div>
+                            <a href="tel:+77270000000" class="contacts-value">+7 727 000 00 00</a>    
+                        </article>
+
+                        <article class="contacts-item">
+                            <div class="contacts-icon">
+                                <img src="img/email.png" alt="" width="28" height="28">
+                            </div>
+                            <div class="contacts-info">
+                                <h3>E-mail</h3>
+                                <p>Send us an email</p>
+                            </div>
+                            <a href="mailto:almatytravel@narxoz.kz" class="contacts-value">almatytravel@narxoz.kz</a>
+                        </article>
+
+                        <article class="contacts-item">
+                            <div class="contacts-icon">
+                                <img src="img/tiktok.png" alt="" width="28" height="28">
+                            </div>
+                            <div class="contacts-info">
+                                <h3>TikTok</h3>
+                                <p>Short videos from our destinations</p>
+                            </div>
+                            <a href="https://www.tiktok.com/" class="contacts-value" target="_blank" rel="noopener">Visit →</a>
+                        </article>
+
+                        <article class="contacts-item">
+                            <div class="contacts-icon">
+                                <img src="img/instagram.png" alt="" width="28" height="28">
+                            </div>
+                            <div class="contacts-info">
+                                <h3>Instagram</h3>
+                                <p>Photos and stories from our trips</p>
+                            </div>
+                            <a href="https://www.instagram.com/" class="contacts-value" target="_blank" rel="noopener">Visit →</a>
+                        </article>
+
+                        <article class="contacts-item">
+                            <div class="contacts-icon">
+                                <img src="img/location.png" alt="" width="28" height="28">
+                            </div>
+                            <div class="contacts-info">
+                                <h3>Address</h3>
+                                <p>Visit our office</p>
+                            </div>
+                            <p class="contacts-value">55 Zhandosov Street, Almaty</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts-request">
+            <div class="container">
+                <div class="contacts-special">
+                    <div class="contacts-special-text">
+                        <h2 class="contacts-special-title">Want a customised trip?</h2>
+                        <p>Tell us about your plans and we will help you create a memorable personalised tour.</p>
+                    </div>
+                    <form class="contacts-special-form" id="request-form" action="#" method="post" novalidate>
+
+                        <div class="contacts-field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="name-error">
+                            <span class="contacts-error" id="name-error"></span>
+                        </div>
+
+                        <div class="contacts-form-row">
+                            <div class="contacts-field">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+7 700 000 00 00" autocomplete="tel" required aria-describedby="phone-error" pattern="\+7 \d{3} \d{3} \d{2} \d{2}">
+                                <span class="contacts-error" id="phone-error"></span>
+                            </div>
+                            <div class="contacts-field">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="name@mail.kz" autocomplete="email" required maxlength="150" aria-describedby="email-error">
+                                <span class="contacts-error" id="email-error"></span>
+                            </div>
+                        </div>
+
+                        <div class="contacts-form-row">
+                            <div class="contacts-field">
+                                <label for="date">Travel date</label>
+                                <input type="date" id="date" name="date" required max="2099-12-31" aria-describedby="date-error">
+                                <span class="contacts-error" id="date-error"></span>
+                            </div>
+                            <div class="contacts-field">
+                                <label for="guests">Number of travellers</label>
+                                <input type="number" id="guests" name="guests" placeholder="From 1 to 10" min="1" max="10" required aria-describedby="guests-error">
+                                <span class="contacts-error" id="guests-error"></span>
+                            </div>
+                        </div>
+
+                        <div class="contacts-field">
+                            <label for="wishes">Travel preferences (optional)</label>
+                            <textarea name="wishes" id="wishes" rows="6" maxlength="300" placeholder="For example: a family beach holiday" aria-describedby="wishes-counter"></textarea>
+                            <p class="contacts-counter" id="wishes-counter">0/300</p>
+                        </div>
+
+
+                        <button type="submit" class="button contacts-submit">Send booking request</button>
+                        <p class="contacts-success hidden" id="form-success" role="status"></p>
+                        <p class="data-status error" id="form-error" role="alert" hidden></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <p class="logo">Almaty Travel</p>
+                <p>Travel agency in Almaty, Kazakhstan.</p>
+                <p>© 2026 Almaty Travel</p>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-title">Pages</h2>
+                <a href="index.html">Home</a>
+                <a href="tours.html">Tours</a>
+                <a href="about.html">About</a>
+                <a href="contacts.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h2 class="footer-title">Get in touch</h2>
+                <a href="tel:+77270000000">+7 727 000 00 00</a>
+                <a href="mailto:almatytravel@narxoz.kz">almatytravel@narxoz.kz</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.tiktok.com/">TikTok</a>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" id="top-button" class="top-button" aria-label="Back to top">↑</button>
+</body>
+</html>
